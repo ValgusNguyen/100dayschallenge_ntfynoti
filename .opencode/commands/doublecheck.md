@@ -11,19 +11,29 @@ Read `AGENT.md` first. Then read `week<N-1>.md`, `workout<N-1>.md`, `week<N>.md`
 `workout<N>.md`, and `review<N-1>.md` if it exists. Do not write the review until
 you have the actuals below — a plan compared against itself proves nothing.
 
-## 1. Get the actuals
+## 1. Gather the actuals
 
-Ask me in one round, 3–6 numbered questions, each with concrete options and a
-default:
+Read the week's daily logs first: every `logs/<YYYY-MM-DD>.md` whose date falls
+inside week N (Monday–Sunday). These are written by `/report` and are the primary
+source — do not re-ask me for anything already in them.
 
-- sessions actually done vs planned (lifts, runs, morning walks, Friday, Saturday)
-- daily step totals, or which days cleared the floor
-- bedtime: nights at or before target, and nights under 7 h
+**Every missing day gets asked about again here — this is the weekend catch-up.**
+Do not leave a day as a silent gap just because it had no log. For each day without
+a log, ask me once for that day's food, steps, workout and sleep, then write
+`logs/<date>.md` in the `/report` format before writing the review. Keep it to one
+compact round: one line per missing day, four fields each.
+
+If I cannot remember a field, record `not reported` for that field and list the day
+under **Data gaps**. Never infer a missing day, and never fill it from the plan —
+planned is not actual.
+
+Then ask the rest in the same or a following short round:
+
 - weight: **direction only** — down / flat / up / not recorded. Never numbers.
-- food: one dish eaten twice, cook timing held, snack kept, any improvised food
-- what got in the way: time, energy, soreness, work, sleep debt
+- any improvised food or missed session the logs do not show
+- what got in the way, if it is not already in the Notes
 
-Never ask me for a fact you can read from the files.
+Never ask me for a fact you can read from the files or the logs.
 
 ## 2. Write `review<N>.md`
 
@@ -45,7 +55,7 @@ Use exactly this structure:
 | Food format | | | |
 
 ## What worked
-<What moved, and the number that shows it moved. Cite the file it came from.>
+<What moved, and the number that shows it moved. Cite the log file and date.>
 
 ## What didn't
 <Separate execution failure from plan failure. A plan that was not executed is
@@ -59,7 +69,8 @@ not evidence the plan was wrong — say which one this was.>
 it worked.>
 
 ## Data gaps
-<What we still do not know, and what would measure it next week.>
+<Days with no log, fields marked not reported, and what would measure them next
+week.>
 
 ## Evidence notes
 <Label every causal claim strong / mixed / weak / unknown, and link the source

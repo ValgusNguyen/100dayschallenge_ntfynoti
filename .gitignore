@@ -1,3 +1,7 @@
 .ntfy-topic
 .ntfy-token
 .ntfy-credentials
+workout*.md
+week*.md
+review*.md
+/logs

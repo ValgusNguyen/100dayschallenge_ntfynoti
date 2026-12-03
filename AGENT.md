@@ -50,7 +50,7 @@ for the week you are working on.
 
 ## Queue state (update after every batch)
 
-- Queued through: **Sun 29 Nov 22:15** (week 3), 26 messages.
+- Queued through: **Sun 6 Dec 21:45** (week 4), 24 messages.
 - Week 3 files: `week3.md` and `workout3.md` written and confirmed.
 - Week 3 message types: **cook 19:00** (Sun 22 at 19:45 as the bridge),
   **briefing 07:00 / 08:00**, pings Mon/Wed 18:30, Tue/Thu 19:45, wind-down
@@ -60,9 +60,19 @@ for the week you are working on.
   ignore it; the week-3 cook message is the current menu.
 - **Server accepted 8 days ahead** on 21 Nov — no need to split the last day.
 - Briefings carry no weigh-in reminder and no step count (standing rule above).
-- Next batch: **week 4** — needs plan confirmation before anything is queued.
-  Week 4 bedtime 22:45 (ladder). If week 3's four runs and three morning walks
-  all happened, Tuesday intervals go to 6.
+- Week 4 files: `week4.md` and `workout4.md` written Sun 29 Nov, revised Mon 30 Nov;
+  **confirmed and queued Mon 30 Nov**.
+- Week 4 queue: **24 messages, Mon 30 Nov 18:30 → Sun 6 Dec 21:45**. Do not add more
+  without asking.
+- Week 4 messages: cook Mon 19:15, Tue 19:00, Wed 19:15, Thu 19:00, Fri 18:30,
+  Sat 19:00 (Sun 19:00 cook for week 5 **not queued** — week 5 menu pending);
+  briefing Tue–Fri 07:15, Sat/Sun 08:00 (Mon 07:15 missed); pings Mon 18:30,
+  Tue/Thu 19:45, Wed 18:30; wind-down 21:45 (23:00 Fri/Sat); checkpoint Sun 20:30.
+- Week 4 plan: wake 06:30, bed 22:45. Morning walk **06:45–07:15 Mon–Fri**; 10 min at
+  17:30 only if under 7,000 steps; **Wed 45 min walk**; **Sat 45 min long walk**.
+  Strength is the **Juice & Toya fullbody video** Mon 18:30 and Fri 19:00. Tuesday
+  intervals **stay at 5**. Food holds week 3's portions with the **new 7-dish menu**;
+  Friday cook moves to **18:30**.
 
 ## Message template — cook (19:00, for the next day)
 
